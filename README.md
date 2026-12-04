@@ -18,7 +18,7 @@
 | **Intent Accuracy** | 41.26% | 88.77% | 88.53% | **+47.5 pp** | -0.24 pp |
 | **Slot F1** | 16.41% | 85.34% | 85.99% | **+68.9 pp** | +0.65 pp |
 | **Exact Match** | 2.62% | 71.69% | 72.19% | **+69.1 pp** | +0.50 pp |
-| **JSON Valid Rate** | 99.53% | 99.53% | 99.50% | — | -0.03 pp |
+| **JSON Valid Rate** | 99.53% | 99.53% | 99.50% | - | -0.03 pp |
 
 **Key Findings:**
 - Fine-tuning delivers **27× improvement** in exact match (2.62% → 71.69%)
