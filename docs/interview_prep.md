@@ -15,33 +15,6 @@
 
 ---
 
-## 📝 Resume Bullets (copy-paste ready)
-
-### ML Engineering
-- Fine-tuned **Llama-3.2-3B-Instruct** with QLoRA (r=16) on MASSIVE NLU dataset;
-  improved exact match from **2.62% → 71.69%** (27× improvement) on 2,974 test samples
-- Applied **AWQ 4-bit quantization** with zero accuracy loss (+0.5 pp exact match vs fp16)
-  and 40% reduction in inference cost
-- Designed rigorous A/B/C evaluation harness with **bootstrap CI** (n=1000 iterations)
-  across 3 systems (base, fine-tuned, quantized) — 2,974 samples each
-
-### Data & Analysis
-- Conducted 4-quadrant error analysis (Base→FT, FT→AWQ) showing
-  fine-tuning fixed **69.4% of previously wrong predictions** with < 1% regression
-- Implemented **leakage detection**: removed 33 training samples with fingerprints in val/test
-- Built JSON validity checks ensuring >99.5% of outputs are parseable
-
-### MLOps / Infrastructure
-- Published 3 HuggingFace models (adapter, merged FP16, AWQ INT4) with
-  reproducible evaluation code and full experiment documentation
-- Implemented **GitHub Actions CI** with lint, smoke eval, Docker build,
-  and automated AWQ accuracy regression gate (< 5 pp drop = pass)
-- Deployed an **interactive Streamlit dashboard** to Streamlit Cloud for live demo and result exploration
-  — **Live at https://ft-bench.streamlit.app/**
-- Built robust batched inference with **checkpoint/resume logic**
-  (reduced eval time from 18+ hours to ~3.5 hours on T4)
-
----
 
 ## ❓ Common Interview Questions & Answers
 
