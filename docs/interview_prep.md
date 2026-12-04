@@ -1,6 +1,6 @@
-# Interview Prep & Resume Bullets — FT-Bench
+# Interview Prep & Resume Bullets - FT-Bench
 
-> Real numbers from ft-bench. Use these verbatim in interviews and your CV.
+> Real numbers from FT-Bench. Use these verbatim in interviews and your CV.
 
 ---
 
@@ -19,7 +19,7 @@
 ## ❓ Common Interview Questions & Answers
 
 ### "Walk me through your fine-tuning approach."
-I used QLoRA (Quantized LoRA) — specifically rank-16 adapters on all linear layers
+I used QLoRA (Quantized LoRA) - specifically rank-16 adapters on all linear layers
 of Llama-3.2-3B-Instruct. QLoRA keeps the base model frozen in 4-bit NF4 precision
 and trains only the low-rank adapter matrices in bf16. This lets you fine-tune a 3B
 model on a single T4 GPU (16GB VRAM) that would otherwise need 24GB+ in full precision.
