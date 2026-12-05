@@ -177,6 +177,4 @@ AWQ cuts inference cost by ~40% with zero accuracy loss.
 
 This project, its benchmark suites, fine-tuned model checkpoints, and platform architecture are proprietary. Unauthorized reproduction, modification, distribution, or commercial use is strictly prohibited without prior written permission from the author.
 
----
 
-**See [docs/interview_prep.md](docs/interview_prep.md) for resume bullets and deep technical Q&As.**
